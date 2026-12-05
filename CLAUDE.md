@@ -23,7 +23,7 @@ A data repository of amateur radio programming files, not a software project —
 
 - Names are uppercase and at most 9 characters (the longest in the current file). The software shows longer names truncated.
 - Comments start with the repeater's callsign, followed by its location or notes.
-- Only the NOAA weather channels (038–040) are locked out (Skip), so they stay programmed but are skipped while scanning. "likely out of range" in a comment marks a candidate for lockout. The SO-50 channels (111–116) are also candidates, left on Scan for now by choice.
+- The NOAA weather channels (038–040), N7XJQ (027) and the SO-50 channels (111–116) are locked out (Skip), so they stay programmed but are skipped while scanning; 027 and 111–116 were locked out on 2026-12-04 because they kept stopping the scan on static. "likely out of range" in a comment marks a candidate for lockout.
 
 ## `.THD75` record layout
 

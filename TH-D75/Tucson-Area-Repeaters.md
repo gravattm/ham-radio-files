@@ -220,7 +220,8 @@ SO-50 (SaudiSat-1C), an FM ham satellite. Each channel listens on 70 cm and tran
 - **Davis-Monthan AFB (082–086)** shares Tucson approach (048–050). Its tower and ground are part-time. The ATIS frequency (270.1) comes from a single source, so verify it.
 - **Ryan Field (101–104)** has a part-time tower (0600–2000 local); outside those hours 125.8 is the CTAF. **Marana Regional (105–106)** has no tower.
 - **ZAB TUS (107)**, Albuquerque Center's Tucson Low sector, comes from an undated LiveATC listing. Verify it.
-- **SO-50 (111–116)** are on Scan for now but are candidates for Skip: the satellite is only overhead for about 10 minutes per pass, so in a scan these channels mostly pick up noise or other 70 cm signals.
+- **N7XJQ (027)** is locked out (Skip) because it kept stopping the scan on static. It's still programmed for manual use.
+- **SO-50 (111–116)** are locked out (Skip): the satellite is only overhead for about 10 minutes per pass, so in a scan these channels mostly stopped on static. Select them manually during a pass.
 - **Military UHF aviation (081, 083, 085, 086, and MIL GUARD 078)** is AM between 225 and 400 MHz. Use band B.
 
 117 channels total.
